@@ -2,6 +2,13 @@ import { Episode, RssChannel } from "./types";
 
 const ALL_EPISODES: Episode[] = [
   {
+    title: "Hades II",
+    slug: "hades-ii",
+    description: `todo`,
+    releasedOn: null,
+    fileUrl: "https://boysticks-podcast.s3.amazonaws.com/episodes/21_Hades_II.mp3"
+  },
+  {
     title: "Hollow Knight: Silksong",
     slug: "hollow-knight-silksong",
     description: `Sorry for the delay everyone! I just had so much fun editing this episode. I would think things sound ok, but then discover new techniques to make things sound better, and so I'd have to go and apply them to the whole thing.`,
