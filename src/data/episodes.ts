@@ -4,8 +4,8 @@ const ALL_EPISODES: Episode[] = [
   {
     title: "Hades II",
     slug: "hades-ii",
-    description: `todo`,
-    releasedOn: null,
+    description: `'BoyStick Right, you are lord of all, lord of blessed gamers and of mortal lawyers, of every listening thing the broad server nurtures; for you alone are master of commerce, you do define all, ruling their resource with articles unforged.'<br /><br /><b>~The BoyStick Hymns</b> (Anonymous; L. BoyStick translation)`,
+    releasedOn: '2026-05-10',
     fileUrl: "https://boysticks-podcast.s3.amazonaws.com/episodes/21_Hades_II.mp3"
   },
   {
