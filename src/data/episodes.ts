@@ -2,6 +2,13 @@ import { Episode, RssChannel } from "./types";
 
 const ALL_EPISODES: Episode[] = [
   {
+    title: "PRAGMATA",
+    slug: "pragmata",
+    description: `todo`,
+    releasedOn: null,
+    fileUrl: "https://boysticks-podcast.s3.amazonaws.com/episodes/22_PRAGMATA.mp3"
+  },
+  {
     title: "Hades II",
     slug: "hades-ii",
     description: `'BoyStick Right, you are lord of all, lord of blessed gamers and of mortal lawyers, of every listening thing the broad server nurtures; for you alone are master of commerce, you do define all, ruling their resource with articles unforged.'<br /><br /><b>~The BoyStick Hymns</b> (Anonymous; L. BoyStick translation)`,
