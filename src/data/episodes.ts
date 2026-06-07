@@ -4,8 +4,8 @@ const ALL_EPISODES: Episode[] = [
   {
     title: "PRAGMATA",
     slug: "pragmata",
-    description: `todo`,
-    releasedOn: null,
+    description: `Release the Pragmata files.`,
+    releasedOn: '2026-06-07',
     fileUrl: "https://boysticks-podcast.s3.amazonaws.com/episodes/22_PRAGMATA.mp3"
   },
   {
