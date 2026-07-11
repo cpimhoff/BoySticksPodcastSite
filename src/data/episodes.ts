@@ -2,6 +2,13 @@ import { Episode, RssChannel } from "./types";
 
 const ALL_EPISODES: Episode[] = [
   {
+    title: "SAROS",
+    slug: "saros",
+    description: `todo`,
+    releasedOn: null,
+    fileUrl: "https://boysticks-podcast.s3.amazonaws.com/episodes/23_SAROS.mp3"
+  },
+  {
     title: "PRAGMATA",
     slug: "pragmata",
     description: `Release the Pragmata files.`,
