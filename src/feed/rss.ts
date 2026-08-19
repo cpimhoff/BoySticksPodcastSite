@@ -1,3 +1,4 @@
+import {DESCRIPTION} from "@/constants";
 import { getAllEpisodes } from "@/data/episodes";
 import { RssChannel } from "@/data/types";
 import fs from "fs";
@@ -12,8 +13,7 @@ async function getRssFeed(channel: RssChannel) {
   const now = new Date();
   const options: RSS.FeedOptions = {
     title: channel === "release" ? "BoySticks" : `BoySticks [DRAFT]`,
-    description:
-      "BoySticks is a podcast about video games, hosted by Dylan Forbes and Charlie Imhoff",
+    description: DESCRIPTION,
     site_url: siteUrl,
     feed_url: feedUrl,
     image_url: albumArt,

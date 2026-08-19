@@ -3,6 +3,7 @@ import Image from "next/image";
 import { getAllEpisodes } from "@/data/episodes";
 import { Episode } from "@/data/types";
 import EpisodeIndex from "@/components/EpisodeIndex";
+import {DESCRIPTION} from "@/constants";
 
 type HomePageProps = { episodes: Episode[] };
 export default function Home({ episodes }: HomePageProps) {
@@ -17,8 +18,7 @@ export default function Home({ episodes }: HomePageProps) {
       />
 
       <p className="my-8">
-        BoySticks is a podcast about video games, hosted by <b>Dylan Forbes </b>
-        and <b>Charlie Imhoff</b>.
+        {DESCRIPTION}
       </p>
 
       <div className="mt-16">

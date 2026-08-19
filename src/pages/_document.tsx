@@ -1,3 +1,4 @@
+import {DESCRIPTION} from "@/constants";
 import { Html, Head, Main, NextScript } from "next/document";
 
 export default function Document() {
@@ -6,7 +7,7 @@ export default function Document() {
       <Head>
         <meta
           name="description"
-          content="BoySticks is a podcast about video games, hosted by Dylan Forbes and Charlie Imhoff."
+          content={DESCRIPTION}
         />
         <link rel="icon" href="/favicon.ico" />
       </Head>
