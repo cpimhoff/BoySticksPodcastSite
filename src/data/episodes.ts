@@ -4,8 +4,8 @@ const ALL_EPISODES: Episode[] = [
   {
     title: "SAROS",
     slug: "saros",
-    description: `todo`,
-    releasedOn: null,
+    description: `A naturally-occurring episode exclusive to the BoySticks, and whose unique auditory nature generates significant intellectual energy. Even small quantities of 23_SAROS.mp3 can stimulate any given gamer for potentially hours &ndash; or alternatively massively increase laughter output and/or efficiency.<br /><br />ADDITIONAL INFORMATION NEEDED FOR FURTHER DECRYPTION`,
+    releasedOn: '2026-08-30',
     fileUrl: "https://boysticks-podcast.s3.amazonaws.com/episodes/23_SAROS.mp3"
   },
   {
