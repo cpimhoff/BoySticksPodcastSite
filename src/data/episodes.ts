@@ -2,6 +2,13 @@ import { Episode, RssChannel } from "./types";
 
 const ALL_EPISODES: Episode[] = [
   {
+    title: "CONTROL Resonant",
+    slug: "control-resonant",
+    description: `todo`,
+    releasedOn: null,
+    fileUrl: "https://boysticks-podcast.s3.amazonaws.com/episodes/24_CONTROL_Resonant.mp3"
+  },
+  {
     title: "SAROS",
     slug: "saros",
     description: `A naturally-occurring episode exclusive to the BoySticks, and whose unique auditory nature generates significant intellectual energy. Even small quantities of 23_SAROS.mp3 can stimulate any given gamer for potentially hours &ndash; or alternatively massively increase laughter output and/or efficiency.<br /><br />ADDITIONAL INFORMATION NEEDED FOR FURTHER DECRYPTION`,
