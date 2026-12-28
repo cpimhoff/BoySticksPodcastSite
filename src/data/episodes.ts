@@ -4,8 +4,8 @@ const ALL_EPISODES: Episode[] = [
   {
     title: "CONTROL Resonant",
     slug: "control-resonant",
-    description: `todo`,
-    releasedOn: null,
+    description: `&lt; I am the Right BoyStick / Charlie / chud, and when you press me in I yell / rant / hiccup.&gt;<br /><br />Insights:<br />- When people complain that an enemy is spongy they're really just complaining that it's repetitive to fight.<br />- In an interactive medium, an "affordance leak" occurs when an affordance made for the player to have an intended interaction unintentionally discloses extra information about the medium.<br />- Mr. Zurkon is bad game design.<br />- An idea cannot be an "insight" unless it is original.<br />- The beverage Coke is distinct from its name "Coke"; this is an example of the use–mention distinction.`,
+    releasedOn: '2026-12-28',
     fileUrl: "https://boysticks-podcast.s3.amazonaws.com/episodes/24_CONTROL_Resonant.mp3"
   },
   {
